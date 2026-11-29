@@ -1,0 +1,23 @@
+# # que 1
+# num = 0
+# def even_position(n):
+#     if n<10:
+#         return n
+#     n = n//10
+#     global num
+#     num = num+n%10
+#     even_position(n//10)
+# even_position(69874584)
+# print(num)
+
+# # que 2
+# def reverse_number(n):
+#     if n==0:
+#         return n
+#     num= n%10
+#     print(num , end="")
+#     n= n//10
+#     reverse_number(n)
+# reverse_number(4827)
+
+# que 3

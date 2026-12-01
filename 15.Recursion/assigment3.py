@@ -67,4 +67,23 @@
 #     return contain_digit(number//10,target)
 # contain_digit(4826,6)
 
-# que 8
+# # que 8
+# def string_length(s):
+#     if s == "":
+#         return 0
+#     return 1 + string_length(s[1:])
+# print(string_length("coding"))
+
+# # que 9
+# count = 0
+# def vowels(n):
+#     if n == "":
+#         return
+#     global count
+#     if n[0].lower() in "aeiou":
+#         count += 1
+#     vowels(n[1:])
+# vowels("education")
+# print(count)
+
+# # que 1o

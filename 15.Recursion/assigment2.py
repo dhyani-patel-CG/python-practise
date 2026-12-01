@@ -21,3 +21,15 @@
 # reverse_number(4827)
 
 # que 3
+
+
+# # que 4
+# def count_char(text, target):
+#     if text == "":
+#         return 0
+#     if text[0] == target:
+#         return 1 + count_char(text[1:], target)
+#     else:
+#         return count_char(text[1:], target)
+# print(count_char("promgrmmamming", "m"))
+

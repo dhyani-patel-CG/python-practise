@@ -87,3 +87,14 @@
 # print(count)
 
 # # que 1o
+# def palidrome(str,i,j):
+#     if i<j:
+#         if str[i] != str[j]:
+#             return False
+#     else:
+#         return True
+#     i+=1
+#     j-=1
+#     return palidrome(str,i,j)
+# str = "levehl"
+# print(palidrome(str,0,len(str)-1))

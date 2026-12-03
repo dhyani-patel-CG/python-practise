@@ -20,8 +20,18 @@
 #     reverse_number(n)
 # reverse_number(4827)
 
-# que 3
-
+# # que 3
+# def palidrome(str,i,j):
+#     if i<j:
+#         if str[i] != str[j]:
+#             return False
+#     else:
+#         return True
+#     i+=1
+#     j-=1
+#     return palidrome(str,i,j)
+# str = "levehl"
+# print(palidrome(str,0,len(str)-1))
 
 # # que 4
 # def count_char(text, target):
@@ -33,3 +43,4 @@
 #         return count_char(text[1:], target)
 # print(count_char("promgrmmamming", "m"))
 
+# que 5

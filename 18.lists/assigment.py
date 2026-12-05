@@ -61,21 +61,19 @@
 # print(list[2][0])
 
 # # que 14
-# list = [
-#     [2,3,0],
-#     [1,2,3],
-#     [4,5,6]
-# ]
-# count = 0
-# i = 0
-# j = 0
-# for i in range(len(list)):
-#     a = list[i][j]
-#     i+=1
-#     count+=a
-#     # print(a)
-#     print(count)
-# j+=1
+# row  = int(input("enter number of row: "))
+# col = int(input("enter number of col: "))
+# matrix = []
+# for i in range(row):
+#     lst=[]
+#     for j in range(col):
+#         element = int(input(f"enter element at {i,j}"))
+#         lst.append(element)
+#     matrix.append(lst)
+# for i in range(row):
+#     # for j in range(col):
+#         print(matrix[i])
+#     # print()
 
 # # que 15
 # a = [

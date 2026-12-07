@@ -68,11 +68,11 @@
 # e = {"python" , "git" , "html"}
 # print(a-e)
 
-# que 15
-q = {1,2,3,4}
-e = {2,3,5}
-d = {3,4,6}
-a = q&e
-s = q&d
-w = a|s
-print(w)
+# # que 15
+# q = {1,2,3,4}
+# e = {2,3,5}
+# d = {3,4,6}
+# a = q&e
+# s = q&d
+# w = a|s
+# print(w)

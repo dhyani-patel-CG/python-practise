@@ -74,5 +74,5 @@
 # d = {3,4,6}
 # a = q&e
 # s = q&d
-# w = a|s
+# w = a^s
 # print(w)

@@ -41,6 +41,9 @@
 # c = a|b
 # print(c)
 
+# que 10
+
+
 # # que 11
 # a = {'Asha': 82, 'Ravi': 95, 'Mina': 88}
 # s = max(a.values())
@@ -58,7 +61,10 @@
 # # que 13
 # s = {'Asha': 101, 'Ravi': 102, 'Mina': 103}
 # for key , values in s.items():
-#     print(values,key)
+#     a = values,key
+#     q = {a}
+#     print(q)
+
 
 # # que 14
 # a = {'tea': 40, 'coffee': 80, 'juice': 60, 'water': 20}
@@ -70,6 +76,20 @@
 
 # # que 15
 # q = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+# output = {}
 # for key,value in q.items():
-#     print(value[0],key)
-#     print(value[1],key)
+#     for name in value:
+#         if name not in output:
+#           output[name]=[]
+#         output[name].append(key)
+
+# for key,value in sorted(output.items()):
+#    print(f"{ key }:{",".join(value)}")
+
+# prime number
+# n = int(input("enter a  number: "))
+# for i in range(2,n-1):
+#     if n%i==0:
+#         print("not a prime number!!!")
+#     else:
+#         print("prime number!!!")

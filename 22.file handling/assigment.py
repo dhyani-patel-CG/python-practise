@@ -37,18 +37,25 @@
 #     word = lens.split()
 #     print(len(word))
 
-#  que 8
+# #  que 8
 # with open("assigment.txt","r",encoding="utf-8") as file:
 #     count = 0
 #     num = file.read()
 #     numb = num.split()
-#     count+=numb
-#     print(count)
+#     # print(numb)
+#     length = len(numb)
+#     # print(length)
+#     for i in range(length):
+#       numbm = int(numb[i])
+#     #   print(numbm)
+#       count+=numbm
+#       avg = count/length
+#     print("Total : " , count)
+#     print("Avrage : " , avg)
 
 # # que 9
 # with open("source.txt", "r", encoding="utf-8") as source:
 #     s = source.read()
-
 # with open("assigment.txt","w",encoding="utf-8") as destination:
 #     destination.write(s)
 
@@ -79,6 +86,7 @@
 #         if line.strip():
 #             clean.write(line)
 
+
 # # que 13
 # with open("assigment.txt", "r", encoding="utf-8") as file:
 #     word = file.read()
@@ -91,9 +99,26 @@
 #     print(keyword, ":", count)
 
 
-# que 14
-with open("assigment.txt" , "r" , encoding="utf-8") as file:
-    word = file.readlines()
-    print(word)
-    name,marks = word.strip().split()
-    print(name,marks)
+# # que 14
+# with open("assigment.txt", "r",encoding="utf-8") as file:
+#     data = file.readlines()
+# with open("result.txt", "w",encoding="utf-8") as result:
+#     for line in data:
+#         # print(line)
+#         if line.strip():
+#             name, marks = line.split()
+#             marks = int(marks)
+#             # print(name)
+#             # print(marks)
+#             if marks >= 40:
+#                 result.write(name + " Pass\n")
+#             else:
+#                 result.write(name + " Fail\n")
+
+
+# # que 15
+# with open("assigment.txt","a+",encoding="utf-8") as file:
+#     msg = file.read()
+#     end = file.writelines("\nDay 2: Learning file handling")
+#     print(msg)
+#     print(end)

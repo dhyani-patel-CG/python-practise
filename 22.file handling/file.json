@@ -1,4 +1,10 @@
-{
-    "name": "Neha",
-    "marks": "92"
-}
+[
+    {
+        "name": "Ravi",
+        "marks": "85"
+    },
+    {
+        "name": "Neha",
+        "marks": "92"
+    }
+]

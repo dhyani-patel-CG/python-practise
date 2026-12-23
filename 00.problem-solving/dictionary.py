@@ -78,6 +78,7 @@
 # quantity_sold = {"Pen": 120, "Notebook": 45, "Bag": 8, "Bottle": 20}
 # for key in price:
 #     p = price[key]
+#     print(p)
 #     q = quantity_sold[key]
 #     revenue = p*q
 #     print(key,revenue)
